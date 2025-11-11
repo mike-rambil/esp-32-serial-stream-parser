@@ -1,7 +1,7 @@
-#include <stdio.h>     // Standard I/O functions (printf, etc.)
-#include <fcntl.h>     // For file control options like open()
-#include <termios.h>   // For configuring serial port settings
-#include <unistd.h>    // For read(), write(), close(), and other POSIX functions
+#include <stdio.h>
+#include <fcntl.h>
+#include <termios.h>
+#include <unistd.h>
 
 #define PORT "/dev/ttyUSB0"
 #define BAUD_RATE B115200
